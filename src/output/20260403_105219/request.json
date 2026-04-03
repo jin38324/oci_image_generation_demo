@@ -1,0 +1,9 @@
+{
+  "timestamp": "20260403_105219",
+  "prompt": "设计一张春季饮品促销海报，主视觉为清新果茶，背景有光感渐变和水珠，文字区域预留“新品上市”“限时买一赠一”，整体风格年轻、活力、品牌感强",
+  "size": "512x512",
+  "endpoint_id": "",
+  "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1/images/generations",
+  "output_file": "output.png",
+  "status": "success"
+}

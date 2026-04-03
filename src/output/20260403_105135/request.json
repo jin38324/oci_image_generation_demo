@@ -1,0 +1,9 @@
+{
+  "timestamp": "20260403_105135",
+  "prompt": "创作企业品牌官网首页插画：云计算团队在控制台协作，场景包含数据流、多云节点和安全盾牌，配色专业且现代，适合科技企业宣传",
+  "size": "1024x1024",
+  "endpoint_id": "",
+  "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1/images/generations",
+  "output_file": "output.png",
+  "status": "success"
+}

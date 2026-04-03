@@ -1,0 +1,9 @@
+{
+  "timestamp": "20260403_114343",
+  "prompt": "制作一张中秋节活动宣传图，画面包含月亮、灯笼与家庭团聚元素，整体温暖明亮，具有现代海报质感，文字区域留白",
+  "size": "768x768",
+  "endpoint_id": "",
+  "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1/images/generations",
+  "output_file": "output.png",
+  "status": "success"
+}

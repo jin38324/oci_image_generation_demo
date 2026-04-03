@@ -1,0 +1,9 @@
+{
+  "timestamp": "20260403_111149",
+  "prompt": "生成一张用于中学课堂的科普插图，主题是“太阳系行星比例”，画面简洁清晰，标注准确，色彩友好，适合投屏展示",
+  "size": "512x512",
+  "endpoint_id": "",
+  "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1/images/generations",
+  "output_file": "output.png",
+  "status": "success"
+}
